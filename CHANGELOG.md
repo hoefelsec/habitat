@@ -9,6 +9,10 @@
   arrows change the month. Tap a day to see its agenda the way today's looks, then
   **Back to today** (or the back gesture) to return.
 - Later days show every date a recurring task falls on, not only its next one.
+- **Search on the Apps tab.** A search bar at the bottom finds apps by name as you type.
+  Case and accents don't matter. When only one app matches, it opens on its own.
+- **# in the letter strip**, first in the row, for apps whose names start with a number or
+  symbol.
 
 ### Changed
 
